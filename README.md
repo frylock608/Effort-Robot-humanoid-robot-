@@ -1,2 +1,2 @@
-# Effort-Robot-humanoid-robot-
-A homemade humanoid robot made publicly for use. 
+# Effort (A Humanoid Robot)
+A homemade humanoid robot made publicly for use. Still under development.
